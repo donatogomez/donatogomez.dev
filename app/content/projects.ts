@@ -85,7 +85,7 @@ export const apps: Project[] = [
     id: "bachata-rhythm",
     name: "Bachata Rhythm",
     icon: "/bachatarhythm-icon.webp",
-    status: "soon",
+    status: "live",
     platforms: { es: "iPhone", en: "iPhone" },
     description: {
       es: "App para aprender la musicalidad de la bachata: escucha cómo se construye el ritmo capa a capa, sigue el conteo del 1 al 8 y practica a tu tempo.",
@@ -129,7 +129,9 @@ export const apps: Project[] = [
         },
       },
     ],
-    links: {},
+    links: {
+      appStore: "https://apps.apple.com/app/id6836282884",
+    },
   },
 ];
 
